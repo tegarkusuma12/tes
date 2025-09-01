@@ -2,7 +2,7 @@
 
 int main()
 {
-    printf%^&("%s\n", "hello world");   // << salah
+    printf("%s\n", "rock my world");   // << fixed
     return 0;
 }
 
